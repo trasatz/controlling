@@ -1,0 +1,15 @@
+# Daten des Programms (SQLite-Datenbank, Anhänge)
+data/
+
+# Exportierte Backups aus der App
+Lebensplanung-Backup-*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
